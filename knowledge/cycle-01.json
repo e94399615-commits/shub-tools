@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "cycle": "Инструменты анализа происшествий: базовый набор",
+  "topic_candidate": "EVENT",
+  "articles": [
+    {
+      "registry_id": "R038",
+      "slug": "incident-analysis-overview",
+      "source_id": "6abbd9f4237dc7058807ea18",
+      "body_reviewed": false,
+      "publish": false,
+      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abbd9f4237dc7058807ea18"
+    },
+    {
+      "registry_id": "R037",
+      "slug": "five-whys",
+      "source_id": "6abc7f3a0b09e140229cf85b",
+      "body_reviewed": false,
+      "publish": false,
+      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abc7f3a0b09e140229cf85b"
+    },
+    {
+      "registry_id": "R036",
+      "slug": "ishikawa",
+      "source_id": null,
+      "body_reviewed": false,
+      "publish": false,
+      "source_url": null
+    },
+    {
+      "registry_id": "R035",
+      "slug": "barrier-analysis",
+      "source_id": "6abcf0e61bf85617c4e7adac",
+      "body_reviewed": false,
+      "publish": false,
+      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abcf0e61bf85617c4e7adac"
+    },
+    {
+      "registry_id": "R034",
+      "slug": "choose-incident-method",
+      "source_id": "6abcfa416e4d081792c41b43",
+      "body_reviewed": false,
+      "publish": false,
+      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abcfa416e4d081792c41b43"
+    }
+  ]
+}
