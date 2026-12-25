@@ -9,7 +9,9 @@
       "source_id": "6abbd9f4237dc7058807ea18",
       "body_reviewed": false,
       "publish": false,
-      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abbd9f4237dc7058807ea18"
+      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abbd9f4237dc7058807ea18",
+      "title": "У каждого происшествия на производстве свои причины: 5 Why, Исикава или анализ барьеров?",
+      "original_date": "2026-09-30"
     },
     {
       "registry_id": "R037",
@@ -17,15 +19,19 @@
       "source_id": "6abc7f3a0b09e140229cf85b",
       "body_reviewed": false,
       "publish": false,
-      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abc7f3a0b09e140229cf85b"
+      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abc7f3a0b09e140229cf85b",
+      "title": "После несчастного случая пять раз спросили «почему?». Когда 5 Why помогает, а когда мешает расследованию",
+      "original_date": "2026-10-01"
     },
     {
       "registry_id": "R036",
       "slug": "ishikawa",
-      "source_id": null,
+      "source_id": "6abce556429e4938ff81c32d",
       "body_reviewed": false,
       "publish": false,
-      "source_url": null
+      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abce556429e4938ff81c32d",
+      "title": "Не просто «рыбья кость»: как построить диаграмму Исикавы, которая реально работает",
+      "original_date": "2026-10-02"
     },
     {
       "registry_id": "R035",
@@ -33,7 +39,9 @@
       "source_id": "6abcf0e61bf85617c4e7adac",
       "body_reviewed": false,
       "publish": false,
-      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abcf0e61bf85617c4e7adac"
+      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abcf0e61bf85617c4e7adac",
+      "title": "Почему одной фразы «работник нарушил» недостаточно: разбираем защиту после несчастного случая",
+      "original_date": "2026-10-05"
     },
     {
       "registry_id": "R034",
@@ -41,7 +49,9 @@
       "source_id": "6abcfa416e4d081792c41b43",
       "body_reviewed": false,
       "publish": false,
-      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abcfa416e4d081792c41b43"
+      "source_url": "https://dzen.ru/media/id/5b0be90e77d0e6697af3c528/6abcfa416e4d081792c41b43",
+      "title": "5 Why, Исикава или анализ барьеров: что выбрать после несчастного случая",
+      "original_date": "2026-10-06"
     }
   ]
 }
